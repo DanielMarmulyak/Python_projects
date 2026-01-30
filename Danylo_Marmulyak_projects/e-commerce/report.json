@@ -1,0 +1,22 @@
+[
+  {
+    "id": "ORD-1",
+    "status": "NEW",
+    "value": 100.0
+  },
+  {
+    "id": "ORD-2",
+    "status": "PAID",
+    "value": 50.0
+  },
+  {
+    "id": "ORD-1",
+    "status": "SHIPPED",
+    "value": 100.0
+  },
+  {
+    "id": "ORD-2",
+    "status": "DELIVERED",
+    "value": 50.0
+  }
+]
